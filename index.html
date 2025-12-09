@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Byron Zedrick E. Solina - Resume</title>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* PROFILE */
+    .profile {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 40px;
+      align-items: center;
+    }
+
+    .profile img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid #00A693;
+    }
+
+    .profile_name {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .profile_title {
+      font-weight: 600;
+      margin: 5px 0;
+    }
+
+    .description {
+      margin: 5px 0 15px;
+    }
+
+    /* TWO-COLUMN LAYOUT */
+    .group-1 {
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .left-column,
+    .right-column {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    h3.title {
+      margin-top: 0;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #00A693;
+      padding-bottom: 5px;
+      text-transform: uppercase;
+      font-size: 18px;
+      letter-spacing: 1px;
+    }
+
+    h4 {
+      margin-bottom: 5px;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+
+    /* Highlight color for specific headings and labels */
+    .highlight {
+      color: #646F87;
+    }
+
+    /* CARD STYLING */
+    .card {
+      background-color: #fff;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* INTERESTS */
+    .interest_items {
+      display: flex;
+      gap: 15px;
+    }
+
+    .interest_item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      background: #fff;
+      padding: 10px 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+    }
+
+    /* Icon and text colors */
+    .interest_item i {
+      color: #646F87; /* icon color */
+    }
+
+    .interest_item span {
+      color: #646F87; /* text color */
+      font-weight: 500;
+    }
+
+    /* Hover effect */
+    .interest_item:hover {
+      background-color: #0000000d;
+    }
+
+    .interest_item:hover i,
+    .interest_item:hover span {
+      color: #646F87; /* change icon and text to white on hover */
+    }
+
+    hr {
+      margin: 40px 0;
+      border: 0;
+      border-top: 1px solid #00A693;
+    }
+
+    /* SOCIALS */
+    .social_items {
+      display: flex;
+      gap: 15px;
+    }
+
+    .social_item {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+      color: #646F87;
+      background: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px #0000000d;
+    }
+
+    .social_item:hover {
+      background: #eee;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- PROFILE -->
+    <div class="profile">
+      <div class="profile_profileImg">
+        <img src="./images/1x1.jpg" alt="profile image">
+      </div>
+      <div>
+        <h1 class="profile_name" style="color: #00A693;">
+          Byron Zedrick E. Solina
+        </h1>
+        <p class="profile_title" style="color: #646F87;">Aspiring Software Engineer</p>
+        <p class="description profile_description">
+          I love converting real-world problems into system-based solutions. I build personal apps to practice new stacks and learn by doing.
+        </p>
+      </div>
+    </div>
+
+    <!-- TWO-COLUMN LAYOUT -->
+    <div class="group-1">
+
+      <!-- LEFT COLUMN: ABOUT + SKILLS -->
+      <div class="left-column">
+
+        <!-- ABOUT -->
+        <div class="card">
+          <h3 class="title">ABOUT</h3>
+          <h4 class="highlight">Why You Should Hire Me</h4>
+          <p>
+            I am a fast learner with strong analytical and problem-solving skills. I’m team-oriented but can work independently. I have good attention to detail and a passion for building practical software solutions.
+          </p>
+
+          <h4 class="highlight">Interests</h4>
+          <ul>
+            <li>Web development (front-end & full stack)</li>
+            <li>Mobile app development</li>
+            <li>UI/UX design</li>
+            <li>Cybersecurity fundamentals</li>
+            <li>Data structures & algorithms</li>
+            <li>Creating personal tech projects and exploring new tools</li>
+            <li>Software automation and workflow optimization</li>
+            <li>Cloud deployment and DevOps basics</li>
+            <li>Learning new programming frameworks and modern tech stacks</li>
+          </ul>
+        </div>
+
+        <!-- SKILLS -->
+        <div class="card">
+          <h3 class="title">SKILLS</h3>
+
+          <h4 class="highlight">Programming Languages</h4>
+          <ul>
+            <li>JavaScript</li>
+            <li>PHP</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>HTML & CSS</li>
+            <li>SQL</li>
+          </ul>
+
+          <h4 class="highlight">Frameworks & Tools</h4>
+          <ul>
+            <li>Bootstrap</li>
+            <li>jQuery</li>
+            <li>Alpine.js</li>
+            <li>React (basic)</li>
+            <li>CoreJS</li>
+            <li>VS Code, Git & GitHub, XAMPP</li>
+          </ul>
+
+          <h4 class="highlight">Databases</h4>
+          <ul>
+            <li>MySQL</li>
+          </ul>
+
+          <h4 class="highlight">Platforms</h4>
+          <ul>
+            <li>GitHub Pages</li>
+            <li>XAMPP</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN: PORTFOLIO + EDUCATION -->
+      <div class="right-column">
+
+        <!-- PORTFOLIO -->
+        <div class="card">
+          <h3 class="title">PORTFOLIO</h3>
+
+          <div class="edu_item">
+            <h4 class="highlight">Foodie Express Web Ordering System</h4>
+            <p>
+              A web-based restaurant ordering system with POS, cart feature, receipt generation, and admin management.
+            </p>
+            <p><strong class="highlight">Tech:</strong> HTML, CSS (Bootstrap), JavaScript, jQuery, Alpine.js, PHP, MySQL</p>
+          </div>
+
+          <div class="edu_item">
+            <h4 class="highlight">Blog Post & Comment CRUD App</h4>
+            <p>
+              CRUD application for managing posts & comments with user login, tracking created/updated entries.
+            </p>
+            <p><strong class="highlight">Tech:</strong> PHP, MySQL, HTML, CSS, JavaScript</p>
+          </div>
+
+          <div class="edu_item">
+            <h4 class="highlight">Order Kiosk Web App</h4>
+            <p>
+              Simple kiosk-like ordering interface with order display and receipt generation.
+            </p>
+            <p><strong class="highlight">Tech:</strong> HTML, CSS, JavaScript, jQuery</p>
+          </div>
+
+          <div class="edu_item">
+            <h4 class="highlight">Network Security Case Study Report</h4>
+            <p>
+              Research-based analysis on a real-life security incident covering threats, impacts, and recommendations.
+            </p>
+            <p><strong class="highlight">Tech:</strong> Documentation, network security concepts</p>
+          </div>
+
+          <div class="edu_item">
+            <h4 class="highlight">Static Routing & VPN Network Setup</h4>
+            <p>
+              Designed a small office network with static routing, NAT, firewall rules, and VPN configuration (academic project).
+            </p>
+            <p><strong class="highlight">Tech:</strong> Cisco Packet Tracer, networking concepts</p>
+          </div>
+        </div>
+
+        <!-- EDUCATION -->
+        <div class="card">
+          <h3 class="title">EDUCATION</h3>
+          <div class="certification_item">
+            <h4 class="highlight">Bachelor of Science in Computer Science (BSCS)</h4>
+            <p>
+              Emilio Aguinaldo College – Cavite <br> 2022 – Present (Expected Graduation: 2026)
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- INTEREST ICONS -->
+    <div class="group-2 card">
+      <h3 class="title">INTERESTS</h3>
+      <div class="interest_items">
+        <div class="interest_item">
+          <i data-feather="code" style="color: #646F87;"></i>
+          <span>Coding</span>
+        </div>
+        <div class="interest_item">
+          <i data-feather="book" style="color: #646F87;"></i>
+          <span>Learning</span>
+        </div>
+        <div class="interest_item">
+          <i data-feather="cpu" style="color: #646F87;"></i>
+          <span>Tech</span>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- CONTACT + SOCIALS -->
+    <div class="group-3">
+      <div class="card">
+        <h3 class="title">CONTACT</h3>
+        <p>City of Imus, Cavite, Philippines</p>
+        <p>byronzedrick@gmail.com</p>
+      </div>
+
+      <div class="card">
+        <h3 class="title">SOCIALS</h3>
+        <div class="social_items">
+          <a href="#" class="social_item">
+            <i data-feather="github"></i>
+            <span>bzworkzzz</span>
+          </a>
+          <a href="#" class="social_item">
+            <i data-feather="linkedin"></i>
+            <span>/byronzedricksolina</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    feather.replace();
+  </script>
+</body>
+
+</html>
